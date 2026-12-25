@@ -4,7 +4,7 @@
 
 Проверка компьютера на читы перед вступлением в семью на Majestic RP
 
-### [Скачать программу](https://github.com/funnynewguy001/otus-check/releases/latest/download/OtusCheck.exe)
+### [Скачать программу](https://github.com/otus-rp/otus-check/releases/latest/download/OtusCheck.exe)
 
 [Официальный сайт](https://otusrp.dpdns.org)
 
@@ -50,12 +50,12 @@ Windows 10 и 11 · устанавливать не нужно · после п�
    Get-FileHash .\OtusCheck.exe
    ```
 
-2. Сравните результат с SHA-256 в [последней версии](https://github.com/funnynewguy001/otus-check/releases/latest). Большие и маленькие буквы не важны.
+2. Сравните результат с SHA-256 в [последней версии](https://github.com/otus-rp/otus-check/releases/latest). Большие и маленькие буквы не важны.
 3. Если суммы разные, не запускайте файл и скачайте его заново.
 
 ## Вопросы
 
-**Почему Windows предупреждает?** У программы пока нет платной подписи. Качайте её только отсюда и сверьте SHA-256 с тем, что написан в [последней версии](https://github.com/funnynewguy001/otus-check/releases/latest).
+**Почему Windows предупреждает?** У программы пока нет платной подписи. Качайте её только отсюда и сверьте SHA-256 с тем, что написан в [последней версии](https://github.com/otus-rp/otus-check/releases/latest).
 
 **Видит ли программа мой пароль от Discord?** Нет. Вы входите на discord.com в своём браузере.
 
